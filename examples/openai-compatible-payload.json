@@ -1,0 +1,1 @@
+{"messages":[{"content":"Say hello in one short sentence.","role":"user"}],"model":"YOUR_MODEL_NAME","stream":true}
