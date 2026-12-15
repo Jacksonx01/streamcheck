@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "streamcheck"
+version = "0.1.0"
+description = "Measure streaming HTTP response quality: time to first chunk, inter-chunk gap jitter, and stalls."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Jackson Ma" }]
+keywords = ["streaming", "ttft", "latency", "jitter", "llm", "sse", "http"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Internet :: WWW/HTTP",
+]
+dependencies = []
+
+[project.scripts]
+streamcheck = "streamcheck.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Jacksonx01/streamcheck"
+Issues = "https://github.com/Jacksonx01/streamcheck/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
